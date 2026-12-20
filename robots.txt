@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yui-legame-care.github.io/yui-ibasyo/sitemap.xml

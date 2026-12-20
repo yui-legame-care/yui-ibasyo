@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="傾聴サービス「結」。電話・オンラインで、あなたの気持ちにゆっくり耳を傾けます。初回15分無料。">
+<meta name="theme-color" content="#f8f3fb">
+<meta property="og:title" content="結｜あなたの心に、そっと寄り添う場所。">
+<meta property="og:description" content="話したいことがまとまっていなくても大丈夫。あなたのペースでお話しください。">
+<title>結｜あなたの心に、そっと寄り添う場所。</title>
+<style>
+:root{--bg:#fcf9fd;--paper:#fff;--ink:#453b4b;--muted:#786f80;--purple:#8e78a2;--deep:#665078;--pale:#f0e9f5;--pink:#f7edf2;--line:#e9e1ed;--gold:#c5a56b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yu Gothic","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1040px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#fffaffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-family:"Yu Mincho",serif;font-size:2rem;letter-spacing:.15em;color:var(--deep);white-space:nowrap}.brand:before{content:"";display:inline-block;width:25px;height:25px;margin-right:8px;vertical-align:-3px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 32C8 4 2 25 18 32c-16 7-10 28 14 0 24 28 30 7 14 0 16-7 10-28-14 0Z' fill='none' stroke='%23b66f83' stroke-width='4'/%3E%3Cpath d='M32 32L32 59M32 32L19 51M32 32L45 51' fill='none' stroke='%23c5a56b' stroke-width='3'/%3E%3C/svg%3E")}nav{display:flex;align-items:center;gap:22px;font-size:.88rem;color:#5b4c67}nav a:hover{color:var(--purple)}.nav-cta{background:var(--deep);color:white;padding:8px 18px;border-radius:30px}
+.hero{position:relative;background:#f5eff8}.hero-img{position:relative;aspect-ratio:1.55;max-height:650px;overflow:hidden}.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}.hero-actions{position:absolute;left:0;right:0;bottom:8%;display:flex;justify-content:center;gap:16px;padding:0 5%}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;padding:12px 26px;border:1px solid var(--purple);background:#fff;color:var(--deep);font-weight:600;box-shadow:0 5px 18px #3b28521a;transition:.2s}.btn.primary{background:var(--deep);color:#fff;border-color:var(--deep)}.btn:hover{transform:translateY(-2px);opacity:.9}.hero-note{text-align:center;padding:25px 16px 32px;color:var(--deep);font-family:"Yu Mincho",serif;letter-spacing:.08em}.hero-note strong{display:block;font-size:clamp(1.35rem,3vw,2rem);font-weight:500}.hero-note span{font-family:inherit;color:var(--muted);font-size:.9rem}
+section{padding:72px 0}.tint{background:#f4eff7}.section-head{text-align:center;margin-bottom:30px}.section-head small{font-size:.7rem;letter-spacing:.24em;color:var(--purple)}h2{font-family:"Yu Mincho",serif;font-size:clamp(1.55rem,3vw,2rem);font-weight:500;letter-spacing:.1em;margin:5px 0;color:var(--deep)}.section-head h2:after{content:"";display:block;width:42px;height:1px;background:var(--gold);margin:12px auto 0}.lead{max-width:720px;text-align:center;margin:0 auto;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 8px 25px #5c45620a}.symbol{font-size:1.55rem;color:var(--purple)}.card h3{font-size:1rem;color:var(--deep);margin:8px 0}.card p{font-size:.88rem;color:var(--muted);margin:0}.price{font-family:"Yu Mincho",serif;font-size:2rem;color:var(--deep);line-height:1.4;margin:8px 0}.price small{font-size:.9rem}.featured{border:1px solid #c8b5d6;background:#fffaff}.badge{display:inline-block;background:var(--pale);color:var(--deep);border-radius:30px;padding:3px 12px;font-size:.75rem}.center{text-align:center;margin-top:28px}.profile{max-width:780px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 2fr;gap:26px;align-items:center}.profile-mark{width:150px;height:150px;border-radius:50%;background:var(--pale);display:grid;place-items:center;margin:auto;color:var(--deep);font:3.5rem "Yu Mincho",serif}.profile h3{font-family:"Yu Mincho",serif;color:var(--deep);font-size:1.25rem;margin:0 0 10px}.profile p{color:var(--muted);margin:0 0 10px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tag{background:var(--pale);color:var(--deep);padding:4px 11px;border-radius:30px;font-size:.75rem}.steps{max-width:760px;margin:32px auto 0;display:grid;gap:14px}.step{display:flex;gap:18px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:14px;padding:18px 22px}.num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pale);color:var(--deep);font-family:Georgia,serif}.step h3{margin:0;color:var(--deep);font-size:.98rem}.step p{margin:3px 0 0;color:var(--muted);font-size:.86rem}.faq{max-width:780px;margin:28px auto 0}.faq details{background:white;border:1px solid var(--line);border-radius:12px;padding:15px 20px;margin:10px 0}.faq summary{cursor:pointer;color:var(--deep);font-weight:600}.faq p{color:var(--muted);font-size:.88rem;margin:10px 0 0}.notice{max-width:780px;margin:22px auto 0;background:#f8f3fb;border-left:3px solid var(--purple);padding:16px 20px;color:var(--muted);font-size:.82rem}.quote{padding:48px 20px;text-align:center;background:linear-gradient(120deg,#eee7f4,#f8edf2);color:var(--deep);font-family:"Yu Mincho",serif;font-size:clamp(1rem,2.5vw,1.3rem);letter-spacing:.08em}.contact-box{max-width:760px;margin:auto;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 24px}.contact-box p{color:var(--muted)}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.75rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.nav{min-height:auto;padding:10px 0;align-items:center;flex-wrap:wrap}.brand{font-size:1.55rem}nav{width:100%;justify-content:space-between;gap:8px;font-size:.72rem;flex-wrap:wrap;padding-bottom:5px}.nav-cta{padding:5px 11px}.hero-img{aspect-ratio:1.05}.hero-actions{bottom:5%;gap:9px}.hero-actions .btn{padding:9px 14px;font-size:.8rem}.hero-note{padding:20px 14px 26px}section{padding:52px 0}.cards{grid-template-columns:1fr}.profile{grid-template-columns:1fr;text-align:center;padding:24px 20px}.tags{justify-content:center}.step{padding:15px}.contact-box{padding:26px 18px}}
+
+/* Responsive refinements: desktop, tablet and small phones */
+.wrap{width:min(1080px, calc(100% - 40px))}
+.nav{flex-wrap:wrap;padding:10px 0}
+nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
+.hero-img{width:100%;aspect-ratio:16/9;max-height:680px}
+.hero-img img{object-fit:cover}
+.cards>*{min-width:0}
+.card,.profile,.step,.contact-box{overflow-wrap:anywhere}
+.btn{min-height:44px;text-align:center}
+@media (min-width:761px) and (max-width:1050px){
+  .nav{align-items:center}
+  nav{gap:10px 14px;font-size:.8rem}
+  .brand{font-size:1.7rem}
+}
+@media (max-width:760px){
+  .wrap{width:min(100% - 32px, 620px)}
+  .nav{gap:8px}
+  .brand{font-size:1.5rem}
+  nav{display:flex;width:100%;justify-content:flex-start;gap:6px 8px}
+  nav a{display:inline-flex;align-items:center;min-height:40px;padding:5px 9px;border-radius:20px;background:#f5eff8}
+  nav .nav-cta{background:var(--deep);color:#fff}
+  .hero-img{width:min(100%, 420px);margin:0 auto;aspect-ratio:4/5;max-height:520px;min-height:0}
+  .hero-img img{width:100%;height:100%;object-fit:contain;object-position:center center}
+  .hero-actions{left:12px;right:12px;bottom:5%;gap:8px;padding:0}
+  .hero-actions .btn{flex:1;padding:10px 8px;font-size:.82rem;min-width:0}
+  .hero-note{padding:20px 18px 26px}
+  .hero-note span{display:block;margin-top:8px}
+  .cards{grid-template-columns:1fr}
+  .profile{grid-template-columns:1fr}
+  .contact-actions{flex-direction:column;align-items:stretch}
+  .contact-actions .btn{width:100%}
+}
+@media (max-width:380px){
+  .wrap{width:calc(100% - 24px)}
+  .brand{font-size:1.35rem}
+  nav{gap:5px}
+  nav a{font-size:.68rem;padding:4px 7px}
+  .hero-img{width:min(100%, 360px);aspect-ratio:4/5;max-height:450px}
+  .hero-note strong{font-size:1.25rem}
+  section{padding:44px 0}
+  .card{padding:21px}
+}
+
+
+/* Hero copy as accessible HTML text */
+.hero-img{position:relative}
+.hero-copy{position:absolute;z-index:2;left:4%;top:10%;width:54%;padding:clamp(12px,2.5vw,28px);border-radius:18px;background:rgba(250,246,252,.96);color:#382546;text-align:center;box-shadow:0 8px 28px #35213b18}
+.hero-copy .hero-brand{font-family:"Yu Mincho",serif;font-size:clamp(1.1rem,2.6vw,2rem);font-weight:600;letter-spacing:.12em;margin:0 0 .5em}
+.hero-copy .hero-brand span{font-size:.62em;font-weight:400}
+.hero-copy h1{font-family:"Yu Mincho",serif;font-size:clamp(1.2rem,3vw,2.25rem);font-weight:600;letter-spacing:.08em;line-height:1.5;margin:.2em 0 .45em;color:#4d3561}
+.hero-copy>p:last-child{font-family:"Yu Mincho",serif;font-size:clamp(.78rem,1.55vw,1.05rem);line-height:1.9;margin:0}
+@media(max-width:760px){
+ .hero-copy{left:4%;top:5%;width:57%;padding:10px 9px;border-radius:12px;background:rgba(250,246,252,.97)}
+ .hero-copy .hero-brand{font-size:clamp(.88rem,4vw,1.15rem);margin-bottom:.25em}
+ .hero-copy h1{font-size:clamp(1rem,4.1vw,1.35rem);line-height:1.45;margin:.2em 0 .35em}
+ .hero-copy>p:last-child{font-size:clamp(.68rem,2.8vw,.82rem);line-height:1.65}
+}
+@media(max-width:380px){
+ .hero-copy{left:3%;top:4%;width:59%;padding:8px 7px}
+ .hero-copy .hero-brand{font-size:.82rem}
+ .hero-copy h1{font-size:.95rem}
+ .hero-copy>p:last-child{font-size:.65rem}
+}
+\n
+/* Japanese title placed visually over the hero illustration */
+.hero-img{position:relative}
+.hero-copy{position:absolute;z-index:2;left:4%;top:30%;width:min(62%,680px);padding:clamp(12px,2.2vw,26px);border-radius:0;background:transparent;color:#382546;text-align:left;box-shadow:none;text-shadow:0 1px 12px rgba(255,245,255,.95),0 0 24px rgba(255,245,255,.8)}
+.hero-copy .hero-brand{font-family:"Yu Mincho",serif;font-size:clamp(1.1rem,2.6vw,2rem);font-weight:600;letter-spacing:.12em;margin:0 0 .35em}
+.hero-copy .hero-brand span{font-size:.62em;font-weight:400}
+.hero-copy h1{font-family:"Yu Mincho",serif;font-size:clamp(1.2rem,3vw,2.25rem);font-weight:600;letter-spacing:.08em;line-height:1.5;margin:.2em 0 .4em;color:#4d3561}
+.hero-copy>p:last-child{font-family:"Yu Mincho",serif;font-size:clamp(.78rem,1.55vw,1.05rem);line-height:1.8;margin:0}
+@media(max-width:760px){.hero-copy{left:3%;top:27%;width:62%;padding:9px 8px;border-radius:0;background:transparent;box-shadow:none}.hero-copy .hero-brand{font-size:clamp(.85rem,3.8vw,1.1rem)}.hero-copy h1{font-size:clamp(.95rem,4vw,1.3rem);line-height:1.4}.hero-copy>p:last-child{font-size:clamp(.65rem,2.7vw,.8rem);line-height:1.55}}
+@media(max-width:380px){.hero-copy{width:60%;padding:7px 6px}.hero-copy h1{font-size:.9rem}.hero-copy>p:last-child{font-size:.62rem}}
+
+
+.profile-photo{width:220px;height:220px;object-fit:cover;border-radius:50%;display:block;box-shadow:0 6px 24px rgba(66,42,55,.14);border:3px solid #fff8f0}
+@media(max-width:760px){.profile-photo{width:180px;height:180px;margin:0 auto 18px}}
+
+/* Reassurance and note sections */
+#reassurance .cards{margin-top:28px}
+#reassurance .card{min-height:178px}
+.note-box{max-width:800px;background:linear-gradient(135deg,#fff 0%,#faf6fc 100%)}
+.note-box p{line-height:2}
+#note .contact-actions .btn{min-width:210px}
+@media(max-width:760px){#reassurance .card{min-height:0}.note-box{padding:24px 18px}#note .contact-actions .btn{min-width:0}}
+
+/* スマートフォンではトップ画像とタイトルを中央に配置 */
+@media (max-width:760px){
+  .hero-img{margin-left:auto;margin-right:auto}
+  .hero-img img{object-position:center center}
+  .hero-copy{
+    left:50%;
+    top:46%;
+    width:86%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+  }
+}
+@media (max-width:380px){
+  .hero-copy{left:50%;top:46%;width:88%;transform:translate(-50%,-50%)}
+}
+
+
+/* トップ画像の文章を左寄せにし、少し左へ配置 */
+.hero-copy{
+  left:2%;
+  right:auto;
+  transform:none;
+  text-align:left;
+}
+@media(max-width:760px){
+  .hero-copy{
+    left:2%;
+    right:auto;
+    width:86%;
+    transform:translateY(-50%);
+    text-align:left;
+  }
+}
+
+
+/* トップ画像の文字色を白に統一 */
+.hero-copy,
+.hero-copy .hero-brand,
+.hero-copy h1,
+.hero-copy>p:last-child{
+  color:#fff;
+  text-shadow:0 2px 5px rgba(35,22,42,.85),0 0 12px rgba(35,22,42,.55);
+}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">結</a><nav aria-label="メインナビゲーション"><a href="#service">傾聴サービス</a><a href="#price">料金</a><a href="#flow">ご利用の流れ</a><a href="#profile">プロフィール</a><a href="#note">note</a><a href="#faq">よくある質問</a><a class="nav-cta" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約する</a></nav></div></header>
+<main id="home">
+<div class="hero"><div class="hero-img"><img src="assets/hero-banner-bob.webp" alt="月明かりの下で本を読む女性のイラスト。"><div class="hero-copy"><p class="hero-brand">結 <span>（ゆい）公式サイト</span></p><h1>心に、小さな居場所を。</h1><p>つらい夜も、がんばれない日も、ここに立ち寄って、<br>少しだけ心をゆるめていきませんか。</p></div><div class="hero-actions"><a class="btn" href="http://lin.ee/xWOOhT4" target="_blank" rel="noopener noreferrer">公式LINE</a><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約する</a></div></div><div class="hero-note"><strong>あなたの心に、そっと寄り添う場所。</strong><span>話したいことがまとまっていなくても大丈夫。あなたのペースでお話しください。</span></div></div>
+<section id="service"><div class="wrap"><div class="section-head"><small>LISTENING SERVICE</small><h2>結の傾聴サービス</h2></div><p class="lead">誰かに話を聴いてほしいとき、気持ちを整理したいとき。結は、あなたの言葉を急かさず、評価せず、丁寧にお聴きします。うまく話そうとしなくても大丈夫です。</p><div class="cards"><article class="card"><div class="symbol">☏</div><h3>電話でお話し</h3><p>声を通して、ゆっくりお話しいただけます。顔を見せる必要はありません。</p></article><article class="card"><div class="symbol">⌁</div><h3>オンラインでお話し</h3><p>ご自宅など、落ち着ける場所からご利用いただけます。利用方法は予約後にご案内します。</p></article><article class="card"><div class="symbol">♡</div><h3>こんなお話をどうぞ</h3><p>日々の悩みや不安、人間関係、寂しさ、うれしかったこと。テーマは自由です。</p></article></div></div></section>
+<section id="reassurance" class="tint"><div class="wrap"><div class="section-head"><small>PLEASE FEEL AT EASE</small><h2>はじめての方へ</h2></div><p class="lead">「こんなことを話していいのかな」「うまく話せるかな」——そんな心配があっても大丈夫です。ここでは、あなたのペースをいちばん大切にします。</p><div class="cards"><article class="card"><div class="symbol">☁</div><h3>話がまとまっていなくても大丈夫</h3><p>順番に話さなくても、言葉が途切れても大丈夫。ゆっくりお待ちします。</p></article><article class="card"><div class="symbol">♡</div><h3>無理に答えを出しません</h3><p>無理に前向きになる必要はありません。アドバイスを急がず、まずは気持ちを聴きます。</p></article><article class="card"><div class="symbol">☾</div><h3>話せる範囲で大丈夫</h3><p>話したくないことは話さなくて大丈夫です。電話なら顔を見せずにお話しできます。</p></article></div><div class="notice">お話の内容や個人情報は、プライバシーに配慮して取り扱います。法令に基づく場合や、生命・身体の保護のため緊急に必要な場合を除き、ご本人の同意なく第三者へ共有しません。なお、このサービスは医療・診断・治療・心理療法や緊急対応を行うものではありません。</div></div></section>
+<section id="price" class="tint"><div class="wrap"><div class="section-head"><small>PRICE</small><h2>料金について</h2></div><p class="lead">初めての方にも安心してお試しいただけるよう、初回15分無料の時間をご用意しています。</p><div class="cards"><article class="card featured"><span class="badge">初めての方</span><h3>初回お試し</h3><div class="price">無料</div><p>15分・お一人様1回限り</p></article><article class="card"><h3>30分プラン</h3><div class="price">1,000円</div><p>日々の出来事や気持ちを、少し話してみたい方に。</p></article><article class="card"><h3>60分プラン</h3><div class="price">1,800円</div><p>時間をかけて、ゆっくり気持ちを言葉にしたい方に。</p></article></div><div class="notice"><strong>ご予約・お支払いについて</strong><br>・予約は24時間受け付けています。<br>・実際の傾聴対応時間は、予約時に個別にご案内します。<br>・電話／オンラインに対応しています。<br>・複数のお支払い方法をご用意しています。利用可能な方法は予約時にご案内します。<br>・延長をご希望の場合は、事前にご相談ください。</div><div class="center"><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">空き状況を確認して予約する</a></div></div></section>
+<div class="quote">「自分に優しく生きていてほしい。」<br>自分だけは、自分の味方でいてあげてほしい。</div>
+<section id="flow"><div class="wrap"><div class="section-head"><small>HOW TO USE</small><h2>ご利用の流れ</h2></div><div class="steps"><div class="step"><span class="num">01</span><div><h3>予約する</h3><p>予約ページから希望のプラン・日時をお選びください。お問い合わせは公式LINEでも受け付けています。</p></div></div><div class="step"><span class="num">02</span><div><h3>詳細のご案内</h3><p>予約確定後、対応日時や電話・オンラインの利用方法、お支払い方法をご案内します。</p></div></div><div class="step"><span class="num">03</span><div><h3>ゆっくりお話し</h3><p>話す内容が決まっていなくても大丈夫です。あなたのペースでお話しください。</p></div></div></div></div></section>
+<section id="profile" class="tint"><div class="wrap"><div class="section-head"><small>PROFILE</small><h2>聴き手について</h2></div><div class="profile"><img class="profile-photo" src="%E3%83%A9%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E6%9E%A0%E3%81%AE%E5%A5%B3%E6%80%A7%E3%81%A8%E7%AC%91%E9%A1%94%E3%81%AE%E7%8C%AB.png" alt="プロフィール写真。ボブヘアの女性が猫を抱いて微笑んでいるイラスト。"><div><h3>こんにちは、結です。</h3><p>誰かが安心して気持ちを話せる時間を大切にしたいと思い、傾聴について学び、活動しています。答えを急がず、その人の言葉や気持ちを尊重することを心がけています。</p><p>あなたが少しでも自分に優しくなれるような、心の小さな居場所を目指しています。</p><div class="tags"><span class="tag">SNSカウンセラー</span><span class="tag">傾聴アソシエ上級カウンセラー</span></div></div></div></div></section>
+<section id="note"><div class="wrap"><div class="section-head"><small>NOTE</small><h2>言葉で綴る、結のこと</h2></div><div class="contact-box note-box"><p>傾聴について学んだこと、日々感じたこと、読書や執筆のこと。<br>noteに、結の想いや日々の言葉を綴っています。<br>ご利用の前に、どんな人がどんな気持ちで活動しているのか、よかったら読んでみてください。</p><div class="contact-actions"><a class="btn primary" href="https://note.com/akumnchan_0505" target="_blank" rel="noopener noreferrer">結のnoteを読む</a><a class="btn" href="https://note.com/akumnchan_0505/n/n6b249e3b3bdd" target="_blank" rel="noopener noreferrer">傾聴活動についての記事</a></div></div></div></section>
+<section id="faq"><div class="wrap"><div class="section-head"><small>FAQ</small><h2>よくある質問</h2></div><div class="faq"><details><summary>話す内容がまとまっていなくても大丈夫ですか？</summary><p>もちろんです。話しながら気持ちを整理していただいて大丈夫です。沈黙があっても急かしません。</p></details><details><summary>初めてでも利用できますか？</summary><p>はい。初回15分無料のお試しをご利用いただけます。まずは雰囲気を知っていただければと思います。</p></details><details><summary>顔を見せずに利用できますか？</summary><p>電話でのご利用が可能です。オンラインの接続方法については予約確定後にご案内します。</p></details><details><summary>予約は何時までできますか？</summary><p>予約受付は24時間行っています。傾聴の対応可能な日時は別途ご案内します。</p></details><details><summary>秘密は守られますか？</summary><p>お話しいただいた内容はプライバシーに配慮して取り扱います。安全確保などのため必要な場合を除き、ご本人の同意なく第三者に共有しません。</p></details></div><div class="notice">※本サービスは、気持ちや日常のお話をお聴きする傾聴サービスです。医療行為、診断、治療、心理療法を提供するものではありません。緊急の支援や医療的対応が必要な場合は、適切な専門機関をご利用ください。</div></div></section>
+<section id="contact" class="tint"><div class="wrap"><div class="section-head"><small>CONTACT & RESERVATION</small><h2>お申し込み・お問い合わせ</h2></div><div class="contact-box"><p>「少し話してみようかな」と思ったときに。<br>あなたのペースで、一歩ずつお越しください。</p><div class="contact-actions"><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約ページへ</a><a class="btn" href="http://lin.ee/xWOOhT4" target="_blank" rel="noopener noreferrer">公式LINEで問い合わせ</a><a class="btn" href="mailto:akumuchan0505@gmail.com">メールで問い合わせ</a></div></div></div></section>
+</main>
+<footer>© 結｜心に 小さな居場所を。</footer>
+</body></html>
